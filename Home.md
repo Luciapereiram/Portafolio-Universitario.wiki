@@ -6,14 +6,18 @@ Puedes explorar cada uno para ver su propósito, tecnologías utilizadas, retos 
 
 ## Índice de proyectos
 
-### Sistemas Operativos
-- [Sistema de mineros con semáforos POSIX (simulación tipo proof-of-work)](Mineros-y-semaforos-(Sistemas-Operativos))
+### Análisis y Diseño del Software
+- [Fonoteca: gestión de canciones y playlists](Fonoteca-(Analisis-y-Diseno))
+- [Chatbot para atención en cafetería](Chatbot-Cafeteria-(Analisis-y-Diseno))
 
 ### Redes 
 - [Prácticas de análisis de tráfico de red](Practicas-trafico-red-(Redes))
 - [Servidor web con pool de conexiones](Servidor-pool-(Redes))
 - [Sistema distribuido con RabbitMQ](Sistema-distribuido-RabbitMQ-(Redes))
 - [Proyecto IoT con integración de bot de Discord](IoT-Discord-(Redes))
+
+### Sistemas Operativos
+- [Sistema de mineros con semáforos POSIX (simulación tipo proof-of-work)](Mineros-y-semaforos-(Sistemas-Operativos))
 
 ### Trabajo Fin de Grado (TFG)
 - [Simulador cuántico Qiskit integrado en plataforma web Django](Simulador-Cuantico-TFG)
