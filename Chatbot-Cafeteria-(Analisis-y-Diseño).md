@@ -5,7 +5,7 @@ Este proyecto consiste en un **chatbot de atención al cliente** para una cafete
 ## Enfoque de diseño
 
 - Motor de diálogo estructurado.
-- Diagramas UML: diagrama de clases
+- Documentación UML: diagrama de clases
 
 ## Código fuente
 
