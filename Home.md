@@ -10,6 +10,10 @@ Puedes explorar cada uno para ver su propósito, tecnologías utilizadas y enlac
 - [Fonoteca: gestión de canciones y playlists](Fonoteca-(Analisis-y-Diseño))
 - [Chatbot para atención en cafetería](Chatbot-Cafeteria-(Analisis-y-Diseño))
 
+### Ciberseguridad
+- [Gestor de contraseñas seguro con CLI](Gestor-Contraseñas-(Ciberseguridad))
+
+
 ### Redes 
 - [Prácticas de análisis de tráfico de red](Practicas-trafico-red-(Redes))
 - [Servidor web con pool de conexiones](Servidor-pool-(Redes))
