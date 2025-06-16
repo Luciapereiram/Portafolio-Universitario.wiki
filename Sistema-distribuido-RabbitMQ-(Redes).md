@@ -13,5 +13,5 @@ Simulación de un sistema con productores y consumidores representados por clien
 
 ## Tecnologías
 
-- Python
+- Lenguaje Python
 - RabbitMQ
