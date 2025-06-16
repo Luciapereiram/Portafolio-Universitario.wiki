@@ -12,7 +12,7 @@ Este proyecto implementa un sistema de "mineros" donde múltiples procesos compi
 
 [`SistemasOperativos/SistemaMineria/`](../tree/main/SistemasOperativos/SistemaMineria)
 
-## Tecnologías utilizadas
+## Tecnologías
 
 - Lenguaje C
 - Procesos fork
