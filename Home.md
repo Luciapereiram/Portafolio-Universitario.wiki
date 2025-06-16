@@ -2,7 +2,7 @@
 Este repositorio contiene los proyectos más destacados que desarrollé durante mi grado universitario de Ingeniería Informática.
 
 
-Puedes explorar cada uno para ver su propósito, tecnologías utilizadas, retos técnicos, y enlaces al código correspondiente.
+Puedes explorar cada uno para ver su propósito, tecnologías utilizadas y enlaces al código correspondiente.
 
 ## Índice de proyectos
 
