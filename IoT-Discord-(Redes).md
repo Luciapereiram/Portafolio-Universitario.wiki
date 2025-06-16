@@ -14,5 +14,5 @@ Este proyecto simula un sistema domótico con distintos dispositivos aplicando I
 
 ## Tecnologías
 
-- Python
+- Lenguaje Python
 - API de Discord
