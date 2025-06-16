@@ -8,7 +8,7 @@ Puedes explorar cada uno para ver su propósito, tecnologías utilizadas, retos 
 
 ### Análisis y Diseño del Software
 - [Fonoteca: gestión de canciones y playlists](Fonoteca-(Analisis-y-Diseño))
-- [Chatbot para atención en cafetería](Chatbot-Cafeteria-(Analisis-y-Diseno))
+- [Chatbot para atención en cafetería](Chatbot-Cafeteria-(Analisis-y-Diseño))
 
 ### Redes 
 - [Prácticas de análisis de tráfico de red](Practicas-trafico-red-(Redes))
