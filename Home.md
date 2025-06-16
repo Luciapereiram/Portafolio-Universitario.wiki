@@ -10,10 +10,10 @@ Puedes explorar cada uno para ver su propósito, tecnologías utilizadas, retos 
 - [Sistema de mineros con semáforos POSIX (simulación tipo proof-of-work)](Mineros-y-semaforos-(Sistemas-Operativos))
 
 ### Redes 
-- [Prácticas de análisis de tráfico de red con capturas](Practicas-trafico-red-(Redes))
-- [Servidor web multicliente con pool de conexiones](Servidor-pool-(Redes))
-- [Sistema distribuido con RabbitMQ, robots y pedidos](Sistema-distribuido-RabbitMQ-(Redes))
+- [Prácticas de análisis de tráfico de red](Practicas-trafico-red-(Redes))
+- [Servidor web con pool de conexiones](Servidor-pool-(Redes))
+- [Sistema distribuido con RabbitMQ](Sistema-distribuido-RabbitMQ-(Redes))
 - [Proyecto IoT con integración de bot de Discord](IoT-Discord-(Redes))
 
 ### Trabajo Fin de Grado (TFG)
-- [Simulador cuántico Qiskit + Django web app](Simulador-Cuantico-TFG)
+- [Simulador cuántico Qiskit integrado en plataforma web Django](Simulador-Cuantico-TFG)
