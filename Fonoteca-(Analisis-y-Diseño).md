@@ -5,7 +5,7 @@ Este proyecto simula una aplicación de **gestión musical** donde el usuario pu
 ## Enfoque de diseño
 
 - Documentación UML: diagrama de clases.
-- Aplicación de patrones de diseño (MVC, Singleton, etc.).
+- Aplicación de patrones de diseño (Singleton, etc.).
 - Orientado a objetos, con separación clara de lógica y vista.
 
 ## Código fuente
