@@ -7,7 +7,7 @@ Puedes explorar cada uno para ver su propósito, tecnologías utilizadas, retos 
 ## Índice de proyectos
 
 ### Análisis y Diseño del Software
-- [Fonoteca: gestión de canciones y playlists](Fonoteca-(Analisis-y-Diseno))
+- [Fonoteca: gestión de canciones y playlists](Fonoteca-(Analisis-y-Diseño))
 - [Chatbot para atención en cafetería](Chatbot-Cafeteria-(Analisis-y-Diseno))
 
 ### Redes 
